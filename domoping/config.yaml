@@ -1,6 +1,6 @@
 name: DomoPing Agent
 description: Мониторинг Home Assistant с опциональным учётом устройств и батарей
-version: "0.5.3"
+version: "0.5.4"
 url: https://github.com/Sknny/domoping-agent
 slug: domoping
 arch: [amd64, aarch64]
