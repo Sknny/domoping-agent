@@ -1,0 +1,29 @@
+name: DomoPing Agent
+description: Мониторинг Home Assistant с опциональным учётом устройств и батарей
+version: "0.4.0"
+url: https://github.com/Sknny/domoping-agent
+slug: domoping
+arch: [amd64, aarch64]
+startup: services
+boot: auto
+init: false
+homeassistant_api: true
+options:
+  cloud_url: "https://domoping.cloud"
+  pairing_token: ""
+  consent: false
+  inventory: false
+  inventory_names: false
+schema:
+  cloud_url: url
+  pairing_token: password
+  consent: bool
+  inventory: bool?
+  inventory_names: bool?
+  metrics_source: list(host|container|core)?
+  cpu_usage_sensor: str?
+  ram_usage_sensor: str?
+  disk_usage_sensor: str?
+  cpu_temp_sensor: str?
+
+image: ghcr.io/sknny/domoping-agent
